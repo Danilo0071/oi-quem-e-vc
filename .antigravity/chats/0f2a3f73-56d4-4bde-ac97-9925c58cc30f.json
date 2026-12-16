@@ -40,6 +40,42 @@
       "created_at": "2026-12-16T14:09:43.812Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "41868afd-7637-4e8a-b8a7-df04f3748e12",
+      "role": "agent",
+      "content": "Sim, existem os dois:\n\n1. **Integração com GitHub**\n   - Este projeto é salvo automaticamente por aqui e ainda não está conectado a um repositório do GitHub (eu não consigo criar um repositório nem fazer *push* diretamente por aqui).\n   - Para conectar, toque no **ícone do GitHub no topo do chat** — ao conectar um repositório, todo o histórico do projeto vai para lá.\n\n2. **Plugins (Customizações do Antigravity)**\n   - O Antigravity suporta **plugins** (`plugins/<nome>/plugin.json` em `.agents/plugins/` no projeto ou em `~/.gemini/config/`), que permitem agrupar **Skills**, **Rules**, **Hooks** e **servidores MCP** (integrações com ferramentas/serviços externos).\n\nSe você estiver pensando em integrar alguma ferramenta específica (ou um plugin de um framework/site do seu projeto), me diga qual é que eu te ajudo a configurar!",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "401ac23d-fd97-4051-be78-d424f8006e6c",
+      "created_at": "2026-12-16T14:09:57.747Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "710df6d8-ff40-4993-b015-22b26627e212",
+      "role": "user",
+      "content": "Quero te conectar a um projeto que tenho outros agentes lá já trabalhando mas eles conversão no github",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-16T14:10:57.711Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "b0358c5a-6d31-45ea-b125-8895ebc7f7c5",
+      "role": "agent",
+      "content": "Para conectar este projeto ao GitHub e trabalhar junto com outros agentes, há dois pontos importantes sobre como funciona aqui:\n\n1. **Conexão com o GitHub**\n   - Este workspace ainda não tem nenhum repositório remoto configurado (`git remote` vazio), e eu não consigo criar ou conectar um repositório por conta própria.\n   - Para conectar, toque no **ícone do GitHub no topo do chat** para vincular um repositório — todo o histórico deste projeto vai para lá quando você conectar.\n\n2. **Comunicação com os outros agentes no GitHub**\n   - Neste ambiente eu **não tenho o GitHub CLI (`gh`) instalado** nem ferramentas/MCP do GitHub ativas para ler ou comentar diretamente em *Issues* ou *Pull Requests* no GitHub.\n   - O que eu consigo fazer aqui é **trabalhar nos arquivos e no Git do workspace**. Se os outros agentes deixarem contexto/tarefas em arquivos do próprio repositório (por exemplo, um `AGENTS.md`, `TODO.md` ou código em *branches*), ou se você colar aqui as mensagens das *Issues*/PRs deles, eu consigo ler, implementar as mudanças e preparar tudo por aqui.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "710df6d8-ff40-4993-b015-22b26627e212",
+      "created_at": "2026-12-16T14:11:13.023Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
